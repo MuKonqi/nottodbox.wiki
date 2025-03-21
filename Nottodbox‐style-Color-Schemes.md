@@ -1,5 +1,3 @@
-# Nottodbox-style Color Schemes
-
 > [!IMPORTANT]
 > You can create color scheme easily with in Nottodbox's appareance settings.
 
